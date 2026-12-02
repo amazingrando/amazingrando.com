@@ -114,14 +114,6 @@ export function NavPrimary({ className }: { className?: string }) {
           </Link>
         </NavigationMenuItem>
 
-        <NavigationMenuItem>
-          <Link href="/principles" legacyBehavior passHref>
-            <NavigationMenuLink className={navigationMenuTriggerStyle()}>
-              Principles
-            </NavigationMenuLink>
-          </Link>
-        </NavigationMenuItem>
-        
       </NavigationMenuList>
     </NavigationMenu>
   )
