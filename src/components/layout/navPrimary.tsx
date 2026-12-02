@@ -114,6 +114,14 @@ export function NavPrimary({ className }: { className?: string }) {
           </Link>
         </NavigationMenuItem>
 
+        <NavigationMenuItem>
+          <Link href="/writing" legacyBehavior passHref>
+            <NavigationMenuLink className={navigationMenuTriggerStyle()}>
+              Writing &amp; Talks
+            </NavigationMenuLink>
+          </Link>
+        </NavigationMenuItem>
+
       </NavigationMenuList>
     </NavigationMenu>
   )
